@@ -1,0 +1,22 @@
+<br />
+<b>Warning</b>:  setlocale() [<a href='function.setlocale.html'>function.setlocale</a>]: Passing locale category name as string is deprecated. Use the LC_* -constants instead. in <b>/var/www/sda/2/6/eminemconnection/forum/sources/functions.php</b> on line <b>730</b><br />
+<html>
+<!-- Mirrored from http://eminemconnection.free.fr/forum/index.php by HTTrack Website Copier/3.x [XR&CO], Fri, 11 Dec 2026 04:35:43 GMT -->
+<head><title>Invision Power Board Erreur Base de Donn&eacute;es</title>
+    		   <style>P,BODY{ font-family:arial,sans-serif; font-size:11px; }</style></head><body>
+    		   &nbsp;<br><br><blockquote><b>Il semble y avoir une erreur avec la base de donn&eacute;es EminemConnection.</b><br>
+    		   Vous pouvez essayer d&#039;actualiser la page en cliquant <a href="javascript:window.location=window.location;">ici</a>, si cela
+    		   ne corrige pas l&#039;erreur, vous pouvez contacter l&#039;administrateur des forums en cliquant <a href='mailto:gouga78@hotmail.com?subject=Erreur+SQL'>ici</a>
+    		   <br><br><b>Erreur Renvoy&eacute;e</b><br>
+    		   <form name='mysql'><textarea rows="15" cols="60">mySQL query error: SELECT f.*, c.id as cat_id, c.position as cat_position, c.state as cat_state, c.name as cat_name, c.description as cat_desc,
+        		   c.image, c.url, m.member_name as mod_name, m.member_id as mod_id, m.is_group, m.group_id, m.group_name, m.mid
+        		   from ibf_forums f, ibf_categories c
+        		   LEFT JOIN ibf_moderators m ON (f.id=m.forum_id)
+        		   WHERE f.category=c.id
+        		   order by c.position, f.position
+
+mySQL error: Unknown column 'f.id' in 'on clause'
+mySQL error code: 1054
+Date: Friday 11th of December 2026 05:35:41 AM</textarea></form><br>Veuillez nous excuser pour la g&ecirc;ne occasionn&eacute;e</blockquote></body>
+<!-- Mirrored from http://eminemconnection.free.fr/forum/index.php by HTTrack Website Copier/3.x [XR&CO], Fri, 11 Dec 2026 04:35:43 GMT -->
+</html>
